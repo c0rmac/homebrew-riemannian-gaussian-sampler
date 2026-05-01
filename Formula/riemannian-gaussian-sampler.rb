@@ -1,8 +1,8 @@
 class RiemannianGaussianSampler < Formula
   desc "Efficient exact spectral sampling from Riemannian Gaussian distributions on SO(d) and V(n,k)"
   homepage "https://github.com/c0rmac/riemannian-gaussian-sampler"
-  url "https://github.com/c0rmac/riemannian-gaussian-sampler/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "0c7f94f28f514867fb208f360dacd92d7d560e79a85a7c773f56daaddaaca9be"
+  url "https://github.com/c0rmac/riemannian-gaussian-sampler/archive/refs/tags/v1.1.1.tar.gz"
+  sha256 "2be3c2d1c6e1db82f41adeada27a99d5c766de3c3148cb89827405cde9a6d116"
   license "MIT"
 
   depends_on "cmake" => :build
